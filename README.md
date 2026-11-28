@@ -265,4 +265,16 @@ KEYLOGGER
 
 #Iniciar arquivo keylogger_email.py
   python .\keylogger_email.py
+
       
+#Mendidas de proteção
+  . Manter as pessoas informadas sobre os ataques e como evitar
+  . Manter o sistema atualizado
+  . Evitar o download de programas suspeitos
+  . Usar conta padrão
+  . Backup offline de dados
+  . Acesso controlado a pastas
+  . Usar cofres para gerenciar as senhas
+  . Autenticação em duas etapas
+
+  
